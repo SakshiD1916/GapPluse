@@ -1,4 +1,4 @@
-# 🚀 GapPulse – Real-Time Problem Discovery & Solution Marketplace
+# GapPulse – Real-Time Problem Discovery & Solution Marketplace
 
 **Discover the Gap. Build What Matters.**
 
