@@ -159,4 +159,4 @@ Open the local URL displayed in the terminal.
 
 We believe innovation should begin with understanding real problems, not simply creating products.
 
-**GapPulse : Discover the Gap. Build What Matters.**
+**GapPulse - Discover the Gap. Build What Matters.**
