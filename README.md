@@ -154,7 +154,6 @@ npm run dev
 
 Open the local URL displayed in the terminal.
 
-
 ## 📌 Project Vision
 
 We believe innovation should begin with understanding real problems, not simply creating products.
