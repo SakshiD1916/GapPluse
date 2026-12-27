@@ -55,20 +55,68 @@ Generate structured reports containing problem insights, supporting evidence, an
 ### 8. 💰 Future Solution Marketplace
 Our future vision is a two-sided marketplace where problem owners can sponsor problems through affordable subscriptions or bounties, while developers can earn rewards by building solutions.
 
+## 🏗️ System Architecture
+
+GapPulse uses a frontend-backend architecture with external AI and web intelligence services.
+
+```text
+                 USER
+                   |
+                   v
+          Next.js Frontend
+                   |
+                   v
+            FastAPI Backend
+                   |
+          +--------+--------+
+          |        |        |
+          v        v        v
+       Search   Extract   Research
+        API       API       API
+          |        |        |
+          +--------+--------+
+                   |
+                   v
+          Data Processing
+          & Opportunity
+             Analysis
+                   |
+                   v
+          Supabase PostgreSQL
+                   |
+                   v
+          Results & Reports
+                   |
+                   v
+          Next.js Frontend
+```
+
+**Architecture overview:**
+- The frontend provides the user interface and communicates with backend APIs.
+- FastAPI manages application logic, discovery workflows, research requests, and data processing.
+- You.com APIs provide web search, content extraction, and AI-powered research capabilities.
+- Supabase PostgreSQL stores application data and research records.
+- The frontend retrieves processed results through backend endpoints.
+
+---
+
 ## 🛠️ Technology Stack
 
 | Layer | Technologies |
 |---|---|
-| Frontend | HTML, CSS, JavaScript |
+| Frontend | Next.js, React, JavaScript / TypeScript, CSS, Tailwind CSS |
 | Backend | Python, FastAPI |
 | AI & Web Intelligence | You.com APIs |
-| Search | You.com Web Search API |
+| Web Search | You.com Search API |
 | Content Extraction | You.com Extract API |
-| Research | You.com Research API |
-| Database | [Add actual database] |
+| AI Research | You.com Research API |
+| Database | Supabase PostgreSQL |
+| Authentication | Supabase Auth |
+| PDF Generation | Python, ReportLab |
+| Testing | Pytest, Vitest |
 | Development Tools | VS Code, Git, GitHub |
 
-*Update the frontend and database technologies to match the actual implementation.*
+---
 
 ## 🔄 How GapPulse Works
 
